@@ -1,17 +1,531 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name | AI Engineer</title>
-  <style>body{font-family:sans-serif;max-width:700px;margin:40px auto;padding:0 20px}</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ansh Kumar Gupta | AI Engineer &amp; Full-Stack Builder</title>
+  <meta
+    name="description"
+    content="Portfolio of Ansh Kumar Gupta — Pursuing B.Tech CSE at KIIT (CGPA 8.22), targeting AI Engineering and Full-Stack roles. Projects include Rasoi360, JMD Prime, ScalePulse, and JMD Services."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>Your Name</h1>
-  <p>AI Engineer | Python, Machine Learning, Generative AI</p>
-  <h2>Projects</h2>
-  <p><a href="https://github.com/yourusername/project">Project name</a>: what it does and the result.</p>
-  <h2>Contact</h2>
-  <p>you@example.com</p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Ansh Kumar Gupta Home">
+        <span class="brand-mark">&lt;AKG /&gt;</span>
+        <span class="brand-name">Ansh Kumar Gupta</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <span id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <a
+          class="btn btn-sm btn-primary"
+          href="assets/Ansh_Kumar_Gupta_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume PDF
+        </a>
+        <button
+          id="menu-toggle"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/Ansh_Kumar_Gupta_Resume.pdf" target="_blank" rel="noopener noreferrer">
+        Download Resume PDF
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Pursuing B.Tech CSE @ KIIT (2024–2028) &middot; Targeting AI Engineer Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building <span class="accent">AI-integrated systems</span> from client UI down to SQL &amp; LLM pipelines.
+          </h1>
+
+          <p class="hero-subtitle">
+            I&rsquo;m <strong>Ansh Kumar Gupta</strong>, currently pursuing B.Tech in Computer Science &amp; Engineering (CGPA <strong>8.22</strong>) from Howrah, India. Rather than stopping at isolated scripts or UI mockups, I ship end-to-end applications combining strict TypeScript mobile interfaces, relational databases, authentication workflows, and resilient LLM orchestration.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a
+              class="btn btn-secondary"
+              href="assets/Ansh_Kumar_Gupta_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Download 1-Page Resume
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/AnshKGupta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub &nearr;
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://www.linkedin.com/in/ansh-gupta-97b901413"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn &nearr;
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Profile Highlights">
+            <div class="metric-item">
+              <span class="metric-value">4</span>
+              <span class="metric-label">Shipped Projects</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">19</span>
+              <span class="metric-label">MySQL Tables in Rasoi360</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">8.22</span>
+              <span class="metric-label">Current CGPA</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">3 mo</span>
+              <span class="metric-label">Frontend Internship</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- System Architecture Card -->
+        <aside class="system-card" aria-label="Engineering Stack Snapshot">
+          <div class="system-card-header">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mono-label">ansh_systems_profile.json</span>
+          </div>
+          <pre class="system-code"><code>{
+  <span class="key">"role_target"</span>: <span class="str">"AI Engineer"</span>,
+  <span class="key">"education"</span>: <span class="str">"B.Tech CSE @ KIIT (2024-2028)"</span>,
+  <span class="key">"core_edge"</span>: [
+    <span class="str">"LLM Prompt Orchestration + Fallbacks"</span>,
+    <span class="str">"Full-Stack TypeScript &amp; Node.js"</span>,
+    <span class="str">"Relational SQL (MySQL, Oracle, PG)"</span>,
+    <span class="str">"DSA, Graph Theory, OOP &amp; DBMS"</span>
+  ],
+  <span class="key">"featured_build"</span>: {
+    <span class="key">"name"</span>: <span class="str">"Rasoi360"</span>,
+    <span class="key">"routes"</span>: <span class="num">13</span>,
+    <span class="key">"tables"</span>: <span class="num">19</span>,
+    <span class="key">"languages"</span>: <span class="num">12</span>
+  },
+  <span class="key">"github"</span>: <span class="str">"github.com/AnshKGupta"</span>
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Independent Engineering Builds</p>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-pill active" data-filter="all" type="button">All (4)</button>
+            <button class="filter-pill" data-filter="ai" type="button">AI &amp; Full-Stack</button>
+            <button class="filter-pill" data-filter="backend" type="button">Dual-Stack &amp; Payments</button>
+            <button class="filter-pill" data-filter="mobile" type="button">Mobile &amp; Analytics</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Rasoi360 -->
+          <article class="project-card featured" data-category="ai backend mobile">
+            <div class="project-top">
+              <span class="project-badge badge-primary">Featured &middot; AI + Full-Stack</span>
+              <span class="project-scope mono-label">13 Routes &middot; 19 MySQL Tables</span>
+            </div>
+            <h3 class="project-title">Rasoi360</h3>
+            <p class="project-tagline">AI-Powered Smart Kitchen, Meal Planning &amp; Household Expense Platform</p>
+            <p class="project-desc">
+              End-to-end kitchen platform combining structured LLM recipe generation, live pantry ingredient matching, Firebase Phone OTP verification, Family RBAC sharing, party-group coordination, and grocery expense tracking.
+            </p>
+            <ul class="project-highlights">
+              <li>Built a primary/fallback LLM pipeline (<code>mimo-v2.6-flash-free</code> &rarr; <code>nemotron-3.5-lightning-free</code>) with JSON output sanitization and diet/region-aware deterministic fallbacks.</li>
+              <li>Implemented Main/Sub-user Family RBAC middleware and a pantry matcher across 30 curated dishes plus 12-language UI localization.</li>
+              <li>Integrated Firebase Phone Auth (RS256 Google X.509 cert verification), FCM push notifications, and bill-to-inventory syncing.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>React Native</span>
+              <span>TypeScript</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MySQL</span>
+              <span>Firebase Auth/FCM</span>
+              <span>opencode-ai</span>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-secondary open-modal-btn" data-project="rasoi360" type="button">
+                Architecture Deep-Dive
+              </button>
+              <a
+                class="text-link"
+                href="https://github.com/AnshKGupta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Profile &nearr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: JMD Prime -->
+          <article class="project-card featured" data-category="backend mobile">
+            <div class="project-top">
+              <span class="project-badge badge-primary">Featured &middot; Dual-Stack API</span>
+              <span class="project-scope mono-label">Node.js + PHP Parity</span>
+            </div>
+            <h3 class="project-title">JMD Prime</h3>
+            <p class="project-tagline">Subscription-Gated Mobile Streaming Client &amp; Multi-Dialect Payment Backend</p>
+            <p class="project-desc">
+              Subscription paywall app featuring Google OAuth 2.0, Razorpay checkout and webhook verification, a customized WebView media container, and two feature-equivalent REST API backends.
+            </p>
+            <ul class="project-highlights">
+              <li>Engineered parallel Node.js/Express (Sequelize) and PSR-4 PHP 7.4+ (PDO) backends portable across SQLite, MySQL, PostgreSQL, and Oracle SQL (with update triggers).</li>
+              <li>Integrated Razorpay checkout with HMAC-SHA256 signature verification, Payments API verification, and raw-body webhook processing.</li>
+              <li>Built cross-frame WebView DOM/CSS injection via <code>MutationObserver</code>, download blocking, <code>postMessage</code> logout bridge, and fullscreen orientation locking.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>React Native</span>
+              <span>TypeScript</span>
+              <span>Node.js / Express</span>
+              <span>PHP 7.4+ (PSR-4)</span>
+              <span>Oracle / MySQL / SQLite</span>
+              <span>Razorpay</span>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-secondary open-modal-btn" data-project="jmdprime" type="button">
+                Architecture Deep-Dive
+              </button>
+              <a
+                class="text-link"
+                href="https://github.com/AnshKGupta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Profile &nearr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: ScalePulse -->
+          <article class="project-card featured" data-category="mobile">
+            <div class="project-top">
+              <span class="project-badge badge-primary">Featured &middot; Analytics UI</span>
+              <span class="project-scope mono-label">Strict TypeScript &middot; SVG</span>
+            </div>
+            <h3 class="project-title">ScalePulse</h3>
+            <p class="project-tagline">Offline-First Weight Analytics &amp; BMI Tracking Application</p>
+            <p class="project-desc">
+              Dark-themed mobile health metrics tracker featuring custom interactive SVG charting, lossless unit conversion, statistical pace tracking, and BMI health-range modeling.
+            </p>
+            <ul class="project-highlights">
+              <li>Built in strict TypeScript with Expo Router and local <code>AsyncStorage</code> persistence, storing canonical weights in <code>kg</code> for lossless <code>kg</code>/<code>lbs</code> switching.</li>
+              <li>Developed a custom interactive SVG cubic Bezier trend chart with vertical gradient fills, <code>7D–ALL</code> filters, and tappable point callouts.</li>
+              <li>Computed weekly change rates, net delta, min/max/average stats, and a 4-zone BMI spectrum gauge with customizable height.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>React Native</span>
+              <span>Expo Router</span>
+              <span>TypeScript (Strict)</span>
+              <span>react-native-svg</span>
+              <span>AsyncStorage</span>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-secondary open-modal-btn" data-project="scalepulse" type="button">
+                Architecture Deep-Dive
+              </button>
+              <a
+                class="text-link"
+                href="https://github.com/AnshKGupta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Profile &nearr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: JMD Services -->
+          <article class="project-card" data-category="mobile">
+            <div class="project-top">
+              <span class="project-badge">Mobile App</span>
+              <span class="project-scope mono-label">GPS &middot; SMS &middot; Offline</span>
+            </div>
+            <h3 class="project-title">JMD Services</h3>
+            <p class="project-tagline">Mobile Cab Reservation &amp; Dispatch Notification App</p>
+            <p class="project-desc">
+              4-screen mobile cab reservation flow built with React Native and Expo, supporting GPS reverse-geocoded pickup detection, date/time scheduling, SMS/WhatsApp dispatch, and local booking history.
+            </p>
+            <ul class="project-highlights">
+              <li>Implemented GPS coordinate retrieval and reverse geocoding via <code>expo-location</code> alongside manual pickup/drop input validation.</li>
+              <li>Automated client-side booking confirmation dispatch via <code>expo-sms</code> and one-tap WhatsApp deep links with unique booking ID generation.</li>
+              <li>Persisted full trip and passenger booking records offline in <code>AsyncStorage</code> with vehicle tier selection (4/5/7 Seater).</li>
+            </ul>
+            <div class="tech-tags">
+              <span>React Native</span>
+              <span>Expo 54</span>
+              <span>React Navigation</span>
+              <span>expo-location</span>
+              <span>expo-sms</span>
+              <span>AsyncStorage</span>
+            </div>
+            <div class="project-footer">
+              <button class="btn btn-sm btn-secondary open-modal-btn" data-project="jmdservices" type="button">
+                Architecture Deep-Dive
+              </button>
+              <a
+                class="text-link"
+                href="https://github.com/AnshKGupta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub Profile &nearr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Industry Exposure</p>
+            <h2 class="section-title">Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-head">
+            <div>
+              <h3>Front-End Application Development Intern</h3>
+              <p class="timeline-org">Remotcare Solutions Pvt. Ltd.</p>
+            </div>
+            <span class="timeline-date mono-label">Jun 2026 &ndash; Sep 2026 &middot; 3 Months</span>
+          </div>
+          <ul class="timeline-bullets">
+            <li>Contributed to front-end application development tasks across live company projects under engineering mentorship.</li>
+            <li>Delivered assigned front-end deliverables on schedule while adhering to team engineering workflows, code confidentiality, and data security policies.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Verified Toolkit</p>
+            <h2 class="section-title">Technical Skills</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Programming Languages</h3>
+            <div class="skill-pills">
+              <span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>SQL</span><span>PHP</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>AI &amp; Research</h3>
+            <div class="skill-pills">
+              <span>LLM Prompt Orchestration</span><span>Model Fallback Pipelines</span><span>JSON Output Parsing</span><span>Exploratory Research</span><span>Scientific Experimentation</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Frameworks &amp; Backend</h3>
+            <div class="skill-pills">
+              <span>ReactJS</span><span>React Native</span><span>Expo / Expo Router</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>Sequelize ORM</span><span>JWT Auth</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Databases &amp; Cloud</h3>
+            <div class="skill-pills">
+              <span>MySQL</span><span>Oracle SQL (Triggers &amp; DDL)</span><span>PostgreSQL</span><span>SQLite</span><span>Firebase Auth</span><span>Firebase Cloud Messaging</span>
+            </div>
+          </div>
+
+          <div class="skill-card skill-card-wide">
+            <h3>Computer Science Fundamentals &amp; Tooling</h3>
+            <div class="skill-pills">
+              <span>Data Structures</span><span>Algorithms</span><span>Graph Theory</span><span>Object-Oriented Programming (OOP)</span><span>Database Management Systems (DBMS)</span><span>Git</span><span>GitHub</span><span>ESLint &amp; Prettier</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Academic Background</p>
+            <h2 class="section-title">Education</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card edu-primary">
+            <div class="edu-top">
+              <span class="mono-label">2024 &ndash; 2028 (Pursuing)</span>
+              <span class="edu-score">Current CGPA: 8.22</span>
+            </div>
+            <h3>Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3>
+            <p>Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, Odisha</p>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-top">
+              <span class="mono-label">2024</span>
+              <span class="edu-score">89%</span>
+            </div>
+            <h3>Higher Secondary (Class XII)</h3>
+            <p>Birla High School, Kolkata, West Bengal</p>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-top">
+              <span class="mono-label">2022</span>
+              <span class="edu-score">92.8%</span>
+            </div>
+            <h3>Secondary (Class X)</h3>
+            <p>Don Bosco School, Liluah, West Bengal</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <p class="section-eyebrow">Get In Touch</p>
+            <h2 class="section-title">Open to AI Engineer &amp; Full-Stack Opportunities</h2>
+            <p class="contact-desc">
+              Based in Howrah, West Bengal, India. Reach out for internships, AI engineering builds, or full-stack collaboration.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <button id="copy-email-btn" class="btn btn-primary" type="button" data-email="anshg9530@gmail.com">
+              Copy Email: anshg9530@gmail.com
+            </button>
+            <a class="btn btn-secondary" href="mailto:anshg9530@gmail.com">Send Email</a>
+            <a class="btn btn-ghost" href="tel:+916291714653">+91-6291714653</a>
+            <a
+              class="btn btn-ghost"
+              href="https://www.linkedin.com/in/ansh-gupta-97b901413"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn &nearr;
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/AnshKGupta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ansh Kumar Gupta</span>
+      <span>Built for GitHub Pages &middot; Pure HTML, CSS &amp; JavaScript</span>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div id="project-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="mono-label accent"></span>
+          <h3 id="modal-title" class="modal-title"></h3>
+        </div>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
